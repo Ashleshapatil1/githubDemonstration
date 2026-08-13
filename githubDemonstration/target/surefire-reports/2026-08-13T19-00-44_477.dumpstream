@@ -1,5 +1,0 @@
-# Created at 2026-08-13T19:00:48.007
-Boot Manifest-JAR contains absolute paths in classpath 'D:\InfosysProject\FinCoreBank\githubDemonstration\target\test-classes'
-Hint: <argLine>-Djdk.net.URLClassPath.disableClassPathURLCheck=true</argLine>
-'other' has different root
-
